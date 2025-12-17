@@ -1,0 +1,21 @@
+Checking race_results sample...\n  jockey_id trainer_id  rank   odds
+0     01092      01179     3   36.1
+1     01184      01089     6  255.6
+2     01162      01179    13   83.1
+3     01096      00421    15  348.9
+4     00422      01074     2    7.4\n\nChecking jockeys sample...\n  jockey_id   name            name_kana
+0     00102  秋元　松雄   ｱｷﾓﾄ           ﾏﾂｵ
+1     00103   東　信二  ｱｽﾞﾏ           ｼﾝｼﾞ
+2     00104  油木　宣夫  ｱﾌﾞﾗｷﾞ         ﾉﾌﾞｵ
+3     00105   新井　仁   ｱﾗｲ            ﾋﾄｼ
+4     00106  安藤　正敏  ｱﾝﾄﾞｳ          ﾏｻﾄｼ\n\nChecking trainers sample...\n  trainer_id   name            name_kana
+0      00101  相川　勝敏  ｱｲｶﾜ           ｶﾂﾄｼ
+1      00102  秋山　史郎   ｱｷﾔﾏ           ｼﾛｳ
+2      00103  浅野　武志   ｱｻﾉ            ﾀｹｼ
+3      00104  浅見　国一  ｱｻﾐ            ｸﾆｲﾁ
+4      00106  阿部　新生   ｱﾍﾞ            ﾆｲｵ\n\nChecking Joinability...\n  jockey trainer  cnt
+0  木幡　巧也    牧　光二  556
+1  田口　貫太   大橋　勇樹  422
+2  坂井　瑠星   矢作　芳人  407
+3   斎藤　新    斎藤　誠  326
+4  団野　大成   斉藤　崇史  319\n

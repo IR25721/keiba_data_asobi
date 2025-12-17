@@ -1,0 +1,16 @@
+    cid             name  type  notnull dflt_value  pk
+0     0         horse_id  TEXT        0       None   1
+1     1             name  TEXT        0       None   0
+2     2        name_kana  TEXT        0       None   0
+3     3         name_eng  TEXT        0       None   0
+4     4         sex_code  TEXT        0       None   0
+5     5        hair_code  TEXT        0       None   0
+6     6          sire_id  TEXT        0       None   0
+7     7           dam_id  TEXT        0       None   0
+8     8       damsire_id  TEXT        0       None   0
+9     9         birthday  TEXT        0       None   0
+10   10       breeder_id  TEXT        0       None   0
+11   11         owner_id  TEXT        0       None   0
+12   12  production_area  TEXT        0       None   0
+13   13     lineage_name  TEXT        0       None   0
+14   14     sire_sire_id  TEXT        0       None   0\n
